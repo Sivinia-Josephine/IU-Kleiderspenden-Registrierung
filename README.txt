@@ -22,7 +22,7 @@ Erforderliche Eingaben:
 -Auswahl eines aktuellen Krisengebiets aus einer Liste
 -Keine Eingabe einer Adresse notwendig.
 
-Variante „Abholung“
+1.b Variante „Abholung“
 -Auswahl der Option „Abholung“ im Formular.
 Erforderliche Eingaben:
 -Abholadresse (mit Postleitzahl)
